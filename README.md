@@ -6,7 +6,7 @@ A 3D-printed desktop arm with four joints. You can steer it with hand signs thro
 
 Built as a 10-day internship project at [MindLab](https://github.com/MindLab4), winter 2026.
 
-**Student:** Ramah Basher<br>
+**Student:** Ramah Bashar Masoud<br>
 **Mentor:** Hazem Abdullah
 
 ## The real arm
