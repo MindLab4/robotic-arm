@@ -6,6 +6,31 @@ A 3D-printed desktop arm with four joints. You can steer it with hand signs thro
 
 Built as a 10-day internship project at [MindLab](https://github.com/MindLab4), winter 2026.
 
+## The real arm
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/arm.jpg" width="100%" alt="The finished arm on its white base, with the Arduino and four knobs on a breadboard behind it">
+      <p>The finished arm, with its four knobs on the breadboard behind.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="media/gripper.mp4"><img src="media/gripper.gif" width="100%" alt="The red and black gripper opening and closing"></a>
+      <p>The gripper opening and closing. <a href="media/gripper.mp4">Watch in full quality</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/gripper.jpg" width="100%" alt="Close-up of the gripper: two 3D-printed gears, one red and one black">
+      <p>One motor drives both jaws, through a pair of 3D-printed gears.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/first-motor-test.gif" width="100%" alt="A hand turning a knob while a small motor connected to an Arduino follows it">
+      <p>The first test: one motor following one knob.</p>
+    </td>
+  </tr>
+</table>
+
 ## What's in this repository
 
 | File | What it does |
